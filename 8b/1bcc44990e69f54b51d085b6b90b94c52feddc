@@ -1,0 +1,24 @@
+_layouts/academic.html
+  s_d6de98ab37156f::t_93759e8de022dd 23-25
+README.md
+  s_d6de98ab37156f::t_93759e8de022dd 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8b1bcc44990e69f54b51d085b6b90b94c52feddc",
+  "prompts": {},
+  "sessions": {
+    "s_d6de98ab37156f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fd2-0716-70d0-86d2-37ede5203900",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "HuaJing <pb568964@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_93759e8de022dd": 29
+  }
+}
