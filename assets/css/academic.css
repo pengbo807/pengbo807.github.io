@@ -11,7 +11,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
 a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
 a:hover { color: #092d68; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 button { font: inherit; cursor: pointer; }
 img { display: block; max-width: 100%; }
 p, h1, h2, h3, h4 { margin: 0; }
@@ -57,6 +57,15 @@ p, h1, h2, h3, h4 { margin: 0; }
 .publication-topic:first-child { margin-top: 0; }
 .publication-topic-heading { color: var(--link); font-size: 19px; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
 .publication-topic-intro { line-height: 1.65; margin-bottom: 2px !important; }
+.publication-details { margin-top: 12px; }
+.publication-toggle { display: flex; align-items: center; gap: 6px; width: fit-content; min-height: 44px; padding: 7px 12px; border: 1px solid #d3dae1; border-radius: 4px; color: var(--link); background: #fff; font-size: .875rem; font-weight: 600; line-height: 1.5; list-style: none; cursor: pointer; }
+.publication-toggle::-webkit-details-marker { display: none; }
+.publication-toggle:hover { background: #f3f6fa; border-color: var(--link); }
+.publication-toggle::after { content: '+'; margin-left: 6px; font-size: 1.125rem; line-height: 1; }
+.publication-details[open] > .publication-toggle::after { content: '−'; }
+.publication-toggle-hide, .publication-details[open] > .publication-toggle .publication-toggle-show { display: none; }
+.publication-details[open] > .publication-toggle .publication-toggle-hide { display: inline; }
+.publication-count { font-weight: 400; }
 .publication { padding: 23px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 76px; }
 .publication:last-child { border-bottom: 0; }
 .publication-with-image { display: grid; grid-template-columns: minmax(0, 40%) minmax(0, 1fr); gap: 29px; align-items: center; }
@@ -76,6 +85,34 @@ p, h1, h2, h3, h4 { margin: 0; }
 .publication-summary { margin: 0 !important; font-size: 13px; line-height: 1.65; }
 .detail-list li { margin-bottom: 9px; }
 .detail-date { font-size: 14px; }
+.background-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-areas: "education internships"; gap: 28px; margin-top: 30px; padding: 28px 0; border-top: 1px solid #dfe3e8; border-bottom: 1px solid #dfe3e8; }
+.background-grid > .content-section { min-width: 0; margin-top: 0; }
+.background-grid h2 { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; padding-bottom: 0; border-bottom: 0; color: #292d32; }
+.background-grid #education { grid-area: education; }
+.background-grid #internships { grid-area: internships; border-left: 1px solid #dfe3e8; padding-left: 28px; }
+.experience-list { margin: 0; padding: 0; list-style: none; }
+.experience-entry { display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: start; gap: 12px; padding: 16px 0; }
+.experience-entry:first-child { padding-top: 10px; }
+.experience-entry:last-child { padding-bottom: 0; }
+.experience-entry + .experience-entry { border-top: 1px solid var(--line); }
+.institution-logo { display: flex; align-items: flex-start; justify-content: center; width: 40px; height: 40px; padding-top: 2px; }
+.institution-logo img { width: 40px; height: 40px; object-fit: contain; }
+#education .institution-logo img { width: 32px; height: 32px; }
+.experience-body { min-width: 0; }
+.experience-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 12px; }
+.experience-heading h3 { font-size: 1rem; line-height: 1.5; }
+.experience-heading h3 a { color: var(--link); text-decoration: none; }
+.experience-heading h3 a:hover { color: var(--link); text-decoration: underline; }
+.experience-date { color: var(--muted); font-size: .875rem; font-style: italic; white-space: nowrap; }
+#education .experience-heading { flex-wrap: nowrap; }
+#education .experience-heading h3 { min-width: 0; }
+#education .experience-date { flex-shrink: 0; }
+.experience-role { margin: 4px 0 0 !important; font-size: 1rem; }
+.experience-description { margin: 4px 0 0 !important; font-size: .875rem; color: var(--muted); }
+.honors-list { margin: 0; padding: 0; list-style: none; }
+.honors-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 6px 0; }
+.honor-year { flex: 0 0 auto; color: var(--muted); font-size: .875rem; font-style: italic; font-variant-numeric: tabular-nums; }
+.honors-list strong { min-width: 0; font-weight: 600; }
 .anchor-alias { position: absolute; top: 0; scroll-margin-top: 76px; }
 .copy-email { border: 0; background: transparent; color: var(--link); margin-left: 14px; padding: 5px 0; font-size: 12px; text-decoration: underline; }
 .copy-status { display: inline-block; margin-left: 10px; font-size: 12px; }
@@ -103,6 +140,11 @@ p, h1, h2, h3, h4 { margin: 0; }
 .error-page { padding: 45px 0; min-height: 64vh; }
 .error-page h1 { font-size: 32px; margin: 10px 0 15px; }
 .error-page .button { margin-top: 17px; }
+@media (max-width: 1100px) {
+  .background-grid { display: block; padding: 24px 0; }
+  .background-grid > .content-section + .content-section { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .background-grid #internships { border-left: 0; padding-left: 0; }
+}
 @media (max-width: 1050px) {
   .site-wrap { width: calc(100% - 48px); }
   .academic-frame { grid-template-columns: 190px minmax(0, 1fr); gap: 30px; }
@@ -155,13 +197,15 @@ p, h1, h2, h3, h4 { margin: 0; }
   .publication-summary { font-size: 14px; }
   .authorship-note a { display: block; margin: 3px 0 0; }
   .info-entry header { display: block; }
+  .experience-heading { display: block; }
+  .experience-date { display: block; margin-top: 3px; }
   .copy-status { display: block; margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
   @page { margin: 16mm; }
   body { color: #111; background: #fff; font-size: 10pt; line-height: 1.45; }
-  .site-header, .profile-sidebar, .site-footer, .skip-link, .copy-email, .copy-status { display: none !important; }
+  .site-header, .profile-sidebar, .site-footer, .skip-link, .copy-email, .copy-status, .publication-toggle { display: none !important; }
   .site-wrap, .academic-frame, .info-page { width: 100%; max-width: none; padding: 0; display: block; }
   .info-header { margin-bottom: 13pt; }
   .info-header h1 { font-size: 25pt; margin: 6pt 0; }
@@ -173,6 +217,10 @@ p, h1, h2, h3, h4 { margin: 0; }
   .info-entry h3 { font-size: 10pt; }
   .info-entry p, .info-entry ul { font-size: 9pt; }
   .info-entry li { margin-bottom: 3pt; }
+  .background-grid { display: block; padding: 12pt 0; margin-top: 12pt; }
+  .background-grid #internships { border-left: 0; padding-left: 0; margin-top: 12pt; }
+  .experience-entry { break-inside: avoid; padding: 8pt 0; }
+  .honors-list li { break-inside: avoid; }
   .publication { break-inside: avoid; padding: 5pt 0; }
   .publication h3, .publication h4 { font-size: 10pt; margin-bottom: 4pt; }
   .publication-authors, .publication-venue { font-size: 8pt; margin-bottom: 4pt !important; }

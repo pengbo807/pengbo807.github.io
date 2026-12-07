@@ -3,6 +3,14 @@
   <section class="publication-topic" id="publications-{{ topic.id }}" aria-labelledby="publications-{{ topic.id }}-heading">
     <h3 class="publication-topic-heading" id="publications-{{ topic.id }}-heading">{{ topic.title | escape }}</h3>
     <p class="publication-topic-intro">{{ topic.introduction | escape }}</p>
+    <details class="publication-details">
+      <summary class="publication-toggle">
+        <span class="publication-toggle-show">View publications</span>
+        <span class="publication-toggle-hide">Hide publications</span>
+        <span class="publication-count">({{ topic.papers | size }})</span>
+        <span class="sr-only">for {{ topic.title | escape }}</span>
+      </summary>
+      <div class="publication-papers">
   {% for paper_id in topic.papers %}
   {% assign paper = site.data.publications | where: 'id', paper_id | first %}
   <article class="publication{% if include.thumbnails and paper.thumbnail %} publication-with-image{% endif %}" id="paper-{{ paper.id }}">
@@ -21,6 +29,8 @@
     </div>
   </article>
   {% endfor %}
+      </div>
+    </details>
   </section>
   {% endfor %}
 </div>

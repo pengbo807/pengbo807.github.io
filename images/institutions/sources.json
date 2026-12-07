@@ -1,0 +1,32 @@
+{
+  "retrieved": "2026-12-04",
+  "logos": [
+    {
+      "file": "sjtu.png",
+      "organization": "Shanghai Jiao Tong University",
+      "source_page": "https://vi.sjtu.edu.cn/index.php/articles/base/1",
+      "asset_url": "https://vi.sjtu.edu.cn/img/base/Logo.png",
+      "width": 240,
+      "height": 240,
+      "description": "Official red circular university seal from SJTU visual identity system. Original asset, unmodified."
+    },
+    {
+      "file": "ant-group.svg",
+      "organization": "Ant Group",
+      "source_page": "https://www.antgroup.com/",
+      "asset_url": "https://gw.alipayobjects.com/zos/bmw-prod/bb9478cb-76f2-41b1-863a-a35322f9e85d.svg",
+      "width": 32,
+      "height": 32,
+      "description": "Official blue Ant Group ant-head icon used in the corporate website footer QR code. Original vector asset, unmodified."
+    },
+    {
+      "file": "shanghai-ai-lab.webp",
+      "organization": "Shanghai AI Laboratory",
+      "source_page": "https://www.shlab.org.cn/aboutus",
+      "asset_url": "https://www.shlab.org.cn/static/img/logo_2.5957e86a.webp",
+      "width": 2171,
+      "height": 1275,
+      "description": "Official blue emblem with Chinese and English laboratory names from the institutional About Us page. Original asset, unmodified."
+    }
+  ]
+}

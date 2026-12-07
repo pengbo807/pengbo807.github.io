@@ -6,12 +6,6 @@
     - cauaudit
     - ip-dialog
 
-- id: video-generation
-  title: "Video Generation"
-  introduction: "Video generation can support filmmaking, animation, and education by making visual storytelling and content creation more accessible. My work explores controllable video generation, using pretrained image models to follow motion conditions while maintaining temporal consistency without additional training."
-  papers:
-    - conditionvideo
-
 - id: causality
   title: "Causality"
   introduction: "Causal reasoning helps us move beyond correlations to understand why things happen and what might change when we intervene. It is essential for scientific discovery and informed decision-making. My work spans causal evaluation of language and vision-language models, visual and scalable causal discovery, and combining LLM knowledge with statistical evidence."
@@ -22,3 +16,9 @@
     - causight
     - cello
     - calm
+
+- id: video-generation
+  title: "Video Generation"
+  introduction: "Video generation can support filmmaking, animation, and education by making visual storytelling and content creation more accessible. My work explores controllable video generation, using pretrained image models to follow motion conditions while maintaining temporal consistency without additional training."
+  papers:
+    - conditionvideo

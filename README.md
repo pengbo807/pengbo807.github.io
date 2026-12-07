@@ -6,13 +6,15 @@
 
 | 文件 | 修改内容 |
 | --- | --- |
-| `_pages/about.md` | 个人介绍、News、Publications 开场、教育经历、实习、联系方式 |
+| `_pages/about.md` | 个人介绍、News、教育经历、实习、Honors、Publications 开场、联系方式 |
 | `_data/publication_topics.yml` | 三个研究方向的介绍、每组包含的论文，以及论文显示顺序 |
 | `_data/publications.yml` | 论文标题、作者、年份、会议、链接、摘要和配图信息 |
 
 ### 调整论文顺序或分组
 
 编辑 `_data/publication_topics.yml` 中对应方向的 `papers` 列表。列表从上到下就是页面上的显示顺序；每项必须对应 `_data/publications.yml` 中已有的 `id`。
+
+各方向默认显示标题和简介，点击 “View publications” 展开论文，点击 “Hide publications” 收起；各组互不影响。论文数量自动计算，直接访问单篇论文的锚点链接时会展开对应分组。
 
 ### 新增一篇论文
 
@@ -30,11 +32,12 @@
 | `_includes/publication-list.html` | 按研究方向显示论文列表 |
 | `_includes/profile-icon.html` | 侧栏的小图标 |
 | `assets/css/academic.css` | 字体、颜色、间距、电脑和手机布局 |
-| `assets/js/academic.js` | 手机菜单、复制邮箱、导航高亮 |
+| `assets/js/academic.js` | 手机菜单、复制邮箱、导航高亮、论文锚点定位及打印展开 |
 | `_config.yml` | 网站地址、邮箱、构建设置 |
 | `_pages/404.md`、`sitemap.md`、`terms.md` | 错误页、站点地图、网站说明页 |
 | `images/favicon.svg` | 浏览器标签页图标 |
 | `images/publications/` | 论文配图及来源记录 |
+| `images/institutions/` | 学校与实习单位的 logo 及来源记录 |
 | `images/portraits/` | 保留的个人头像与生成提示词，不会发布到网站 |
 | `Gemfile` | 本地运行网站所需的依赖 |
 | `LICENSE` | 原模板的许可证声明 |

@@ -32,7 +32,7 @@
         "jobTitle": "PhD student",
         "affiliation": [
           {"@type": "Organization", "name": "Shanghai Jiao Tong University"},
-          {"@type": "Organization", "name": "Shanghai Artificial Intelligence Laboratory"}
+          {"@type": "Organization", "name": "Ant Group"}
         ],
         "sameAs": [
           "https://github.com/pengbo807",
@@ -48,10 +48,11 @@
         <a class="home-link" href="{{ '/' | relative_url }}">Homepage</a>
         <nav class="main-nav" aria-label="Main navigation" id="site-navigation">
           <a href="{{ '/#about-me' | relative_url }}"{% if page.home %} data-section="about-me"{% endif %}>About Me</a>
-          <a href="{{ '/#news' | relative_url }}"{% if page.home %} data-section="news"{% endif %}>News</a>
-          <a href="{{ '/#publications' | relative_url }}"{% if page.home %} data-section="publications"{% endif %}>Publications</a>
           <a href="{{ '/#education' | relative_url }}"{% if page.home %} data-section="education"{% endif %}>Education</a>
           <a href="{{ '/#internships' | relative_url }}"{% if page.home %} data-section="internships"{% endif %}>Internships</a>
+          <a href="{{ '/#news' | relative_url }}"{% if page.home %} data-section="news"{% endif %}>News</a>
+          <a href="{{ '/#publications' | relative_url }}"{% if page.home %} data-section="publications"{% endif %}>Publications</a>
+          <a href="{{ '/#honors' | relative_url }}"{% if page.home %} data-section="honors"{% endif %}>Honors</a>
         </nav>
         <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation" hidden><span></span><span></span><span></span></button>
       </div>
@@ -66,7 +67,7 @@
         <ul class="profile-links">
           <li>{% include profile-icon.html icon="location" %}<span>Shanghai, China</span></li>
           <li>{% include profile-icon.html icon="university" %}<a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a></li>
-          <li>{% include profile-icon.html icon="lab" %}<a href="https://www.shlab.org.cn/">Shanghai AI Lab</a></li>
+          <li>{% include profile-icon.html icon="lab" %}<a href="https://www.antgroup.com/">Ant Ling · Ant Group</a></li>
           <li>{% include profile-icon.html icon="email" %}<a href="mailto:{{ site.author.email }}">Email</a></li>
           <li>{% include profile-icon.html icon="github" %}<a href="https://github.com/pengbo807">GitHub</a></li>
           <li>{% include profile-icon.html icon="scholar" %}<a href="https://scholar.google.com/citations?user=PgTjA7cAAAAJ">Google Scholar</a></li>
