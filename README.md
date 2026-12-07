@@ -44,6 +44,8 @@
 
 导航和侧栏在 `_layouts/academic.html` 中直接维护。旧模板的样式、脚本、示例素材和无效配置已清理。
 
+样式和脚本的链接会自动附带构建时间作为版本号，避免发布后新页面继续使用浏览器缓存中的旧文件，无需手动更新。
+
 页面布局参考了 [Pingjie Wang 的主页](https://applewpj.github.io/)，样式为独立实现。论文配图来自原论文或官方项目，来源记录保存在 `images/publications/sources.json`。
 
 ## 本地预览
