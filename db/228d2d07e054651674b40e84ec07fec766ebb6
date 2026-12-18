@@ -1,0 +1,24 @@
+_data/publications.yml
+  s_d6de98ab37156f::t_e2882391935b62 7-8,100-102
+_pages/about.md
+  s_d6de98ab37156f::t_e2882391935b62 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db228d2d07e054651674b40e84ec07fec766ebb6",
+  "prompts": {},
+  "sessions": {
+    "s_d6de98ab37156f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fd2-0716-70d0-86d2-37ede5203900",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "HuaJing <pb568964@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e2882391935b62": 30
+  }
+}
