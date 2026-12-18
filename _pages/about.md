@@ -66,6 +66,7 @@ redirect_from:
 <section id="news" class="content-section" aria-labelledby="news-heading">
   <h2 id="news-heading"><span aria-hidden="true">🔥</span> News</h2>
   <ul class="news-list">
+    <li><span class="news-date">2026.12</span> <a href="https://arxiv.org/abs/2606.03602">CauTion</a> has been accepted to <strong>ICLR 2027</strong>!</li>
     <li><span class="news-date">2026.11</span> I joined the <strong>Ling Team</strong> at <a href="https://www.antgroup.com/">Ant Group</a> as a research intern!</li>
     <li><span class="news-date">2026.05</span> <a href="https://arxiv.org/abs/2602.08629">CauScale</a> is accepted to <strong>ICML 2026</strong>!</li>
     <!-- Historical News months follow the conferences' acceptance-notification schedules:

@@ -4,8 +4,8 @@
 # https://causallu.com/research/ and https://zhangyx0417.github.io/.
 # CauAudit's public arXiv v2 does not mark equal contribution, although the
 # supplied CV describes Bo Peng as a co-first author; retain the public byline.
-# CauTion metadata and equal contribution verified against arXiv:2606.03602v1
-# on 2026-10-09. Its GitHub repository currently announces code as coming soon.
+# CauTion authorship and equal contribution verified against arXiv:2606.03602v1
+# on 2026-10-09. ICLR 2027 acceptance confirmed by the author in December 2026.
 
 - id: clawmark
   thumbnail: "/images/publications/clawmark.webp"
@@ -97,9 +97,9 @@
   short_name: CauTion
   title: "CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery"
   authors: "<strong>Bo Peng</strong>*, Kaiwen Wu*, Sirui Chen, Zhiheng Wang, Yu Qiao, Chaochao Lu"
-  year: 2026
-  venue: "arXiv preprint"
-  status: preprint
+  year: 2027
+  venue: "ICLR"
+  status: accepted
   categories: "causality"
   summary: "Combines statistical algorithm consensus with reliability-calibrated LLM arbitration to resolve disputed causal relations, followed by cycle repair."
   links:
